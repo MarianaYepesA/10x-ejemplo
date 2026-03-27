@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página con Node</title>
+</head>
+<body>
+  <h1>Hola</h1>
+  <p id="msg"></p>
+  <button type="button" id="btn">Pulsar</button>
+
+  <script>
+    const msg = document.getElementById("msg");
+    const btn = document.getElementById("btn");
+    let n = 0;
+    msg.textContent = "JavaScript está activo en el navegador.";
+    btn.addEventListener("click", () => {
+      n += 1;
+      msg.textContent = "Clicks: " + n;
+    });
+  </script>
+</body>
+</html>
